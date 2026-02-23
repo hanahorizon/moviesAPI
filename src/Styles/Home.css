@@ -1,0 +1,12 @@
+.heading{
+    padding: 10px;
+    font-size: 45px;
+
+}
+
+.movie-container{
+display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;    
+  margin-bottom:100px;
+}
